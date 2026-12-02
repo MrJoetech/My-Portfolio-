@@ -1,0 +1,271 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PORTFOLIO</title>
+    <style>
+         body {
+            background: #080808;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        /* hide check box*/
+        #menu-toggle {
+            display: none;
+        }
+        .hambuger {
+            font-size: 30px;
+            color: white;
+            cursor: pointer;
+        }
+        .menu {
+            display: none;
+            background: #111;
+            padding: 20px;
+            margin-top: 15px;
+            border-radius: 8px;
+        }
+        .menu a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            transition: 0,3s;
+        }
+        .menu a:hover{
+           color: #00d4ff;
+           background: #222;
+        }
+        #menu-toggle:checked .menu b{
+            display: block;
+        }
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #080808 ;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+        header {
+            background: #111111;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #222;
+        }
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #00d4ff;
+        }
+        nav a:hover {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+        nav a:hover {
+            color: #00d4ff;
+        }
+        section {
+            padding: 80px 8%;
+        }
+        .home {
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .home h1 {
+            font-size: clamp(35px, 6vw, 60px);
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+        .home h1 span {
+            color: #00d4ff;
+        }
+        .home p {
+            max-width: 600px;
+            color: #aaaaaa;
+            margin-bottom: 30px;
+        }
+        .buttons a {
+            display: inline-block;
+            padding: 12px 25px;
+            margin-right: 10px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .primary {
+            background: #00d4ff;
+            color: #000;
+        }
+        .secondary {
+            border: 10px solid #00d4ff;
+            color: #00d4ff;
+        }
+        h2 {
+            font-size: 32px;
+            margin-bottom: 25px;
+            color: #00d4ff;
+        }
+        .about p {
+            max-width: 800px;
+            color: #cccccc;
+        }
+        .skills-container,
+        .projects-container {
+            display: grid;
+            grid-template-columns: 
+            reapeat (auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background:#151515;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #252525;
+            transition: 0.3s;
+        }
+        .card :hover {
+            transform: translateY(-5px);
+            border-color: #004dff;
+        }
+        .card h3 {
+            margin-bottom: 10px;
+            color: #00d4ff;
+        }
+        .card p {
+            color: #aaaaaa;
+            font-size: 14px;
+        }
+        .contact p {
+            color:#cccccc;
+            margin-bottom: 10px;
+        }
+        .contact a {
+            color: #00d4ff;
+            text-decoration: none;
+        }
+        footer { 
+            text-align: center;
+            padding: 25px;
+            background: #111111;
+            color: #777777;
+            font-size: 13px;
+        }
+        @media (max-width: 60px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+            nav a {
+                margin: 0 7px;
+            }
+            section {
+                padding: 60px 6%;
+            }
+
+        }
+    </style>
+    </head>
+    <body>
+    <!--HEADER-->
+  <header>
+    <H1 style="color: aqua; margin-top: 1; line-height: normal; font-size: 64;"><strong>
+        DJ.</strong> <hr style="position: relative; top: -20px;"> </h1> <br>
+
+       
+        
+    </style>
+
+    <h1> <span style="color: white; font-size: 14;"> <i> welcome to my portfolio </span></i> </span> </BR></header></H1>
+   <input type="checkbox" id="menu-toggle">
+   <label for="menu-toggle" class="hambuger"></label>
+    <nav class="menu">
+<a href="#HOME">HOME</a>
+<a href="#ABOUT">ABOUT</a>
+<a href="#SKILLS">MY SKILLS</a>
+<a href="#PROJECTS">MY PROJECTS</a>
+<a href="#CONTACTS">CONTACTS</a>
+    </nav>
+    <main>
+        <Section id="HOME">
+        <h2>Hello, I'm a <br>
+            <span>web developer</span></h2>
+        <p>I create proffesional digital solutions through web development, Microsoft Office, and creative technology.  </p>
+        </Section>
+    </main>
+    <section id="ABOUT">
+        <h2>About Me</h2>
+        <p>I am a Digital skills specialist with experince in office productivity and web development.I use tools such as Microsoft Word, Excel, and Powerpoint to create professional documents, organize data, build presentations, and handle everyday didgital tasks efficiently. <br> I also have skills in web development, creating responsive and user-friendly websites using modern web technologies. I enjoy combining technical skills with creativity to build practical digital solutions that are clen, functional, and professional.</p>
+ </section> 
+ <section id="SKILLS">
+   <h2>My skills</h2>
+   <div class="skills-container">
+    <div class="card">
+        <h3>office productivity</h3>
+        <p>Microsoft word, Excel, Powerpiont Document Formatting</p>
+    </div>
+    <div class="card">
+    <h3>Web development</h3>
+    <p>HTML, CSS, JavaScript,Responsive web Design</p>
+    </div>
+    <div class="card">
+    <h3>Digital Skills</h3>
+    <p>Data Entry, File Management, Digital Formatting</p>
+</div>
+    
+   </div>
+ </section>
+ <section id="PROJECTS">
+    <h2>My Projects</h2>
+  <div class="projects-container">
+    <div class="card">
+        <h3>Student Registration Form</h3>
+        <p>A student registration form built with HTML and CSS, featuring input fields and organized layouts</p>
+    </div>
+    <div class="card"> 
+    <h3>Personal portfolio</h3>
+    <p>
+        A responsive personal website showcasing my skills,
+        projects, and professional profile.
+    </p>
+    </div>
+    <div class="card">
+        <h3>Office Documents</h3>
+        <p>
+            professional documents, spreadsheets, and presentations created using Microsoft office aplications 
+        </p>   
+    </div>
+ </section>
+<!--contact section-->
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Intrested in working with me or seeing more of my projects?</p>
+<p>Email: <a href="mailto:joedestiny@gamil.com">
+    joedestiny136@gamil.com
+</a></p>
+<p>Whatsapp:
+    <a href="09066716571" target="_blank">
+    message me on whatsapp</a>
+</p>
+</section>
+<!--footer-->
+<footer>
+    <p>© 2026 My portfolio. All rights reserved.</p>
+</footer>
+    
+</body>
+</html>

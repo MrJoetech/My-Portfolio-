@@ -182,10 +182,91 @@
     </head>
     <body>
     <!--HEADER-->
-  <header>
-    <H1 style="color: aqua;  margin-top: 1; line-height: normal; font-size: 32;"><strong>
-        DESTINY JOE</strong> <hr style="position: relative; top: -20px;"> </h1> <br>
+      <header class="hero-header">
 
+    <div class="hero-name">
+        <h1>DESTINY<br>JOE</h1>
+        <div class="name-line"></div>
+    </div>
+
+    <div class="hero-welcome">
+        <h2>DJ.</h2>
+        <p>Welcome to my<br>portfolio</p>
+    </div>
+<style>
+  .hero-header {
+    background: #111;
+    min-height: 450px;
+    padding: 60px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    border-bottom: 1px solid #252525;
+}
+
+.hero-name {
+    position: relative;
+}
+
+.hero-name h1 {
+    color: #00d4ff;
+    font-size: clamp(45px, 7vw, 85px);
+    line-height: 1.15;
+    position: relative;
+    z-index: 2;
+}
+
+.name-line {
+    height: 3px;
+    width: 100%;
+    background: #aaa;
+    margin-top: -30px;
+    position: relative;
+    z-index: 3;
+}
+
+.hero-welcome h2 {
+    color: white;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.hero-welcome p {
+    color: white;
+    font-size: clamp(22px, 3vw, 38px);
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .hero-header {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: 70px 7%;
+        gap: 35px;
+    }
+
+    .hero-name h1 {
+        font-size: 55px;
+    }
+
+    .hero-welcome h2 {
+        font-size: 28px;
+    }
+
+    .hero-welcome p {
+        font-size: 25px;
+    }
+
+    .name-line {
+        margin-top: -20px;
+    }
+}
+  
        
         
     </style>
